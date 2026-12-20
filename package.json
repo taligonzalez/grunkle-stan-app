@@ -1,0 +1,30 @@
+{
+  "name": "grunkle-stan-api",
+  "version": "1.0.0",
+  "description": "An API for all of Grunkle Stan's iconic quotes!!",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "serve": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taligonzalez/grunkle-stan-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/taligonzalez/grunkle-stan-api/issues"
+  },
+  "homepage": "https://github.com/taligonzalez/grunkle-stan-api#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongodb": "^7.10.0",
+    "mongoose": "^9.13.5",
+    "nodemon": "^3.1.11"
+  }
+}
