@@ -2,6 +2,12 @@ const mongoose = require('mongoose')
 
 const QuoteSchema = mongoose.Schema(
     {
+        id: { 
+            type: Number, 
+            unique: true, 
+            required: true 
+        },
+        
         source: {
             type: String,
             required: true
