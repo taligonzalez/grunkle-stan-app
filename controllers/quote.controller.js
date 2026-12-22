@@ -52,7 +52,9 @@ const deleteQuote = async (req, res) => {
 const getRandomQuote = async (req, res) => {
     try {
         const [quote] = await Quote.aggregate([{ $sample: { size: 1 } }]);
+
         if (!quote) return res.status(404).json({ message: "No quotes found" });
+        
         res.status(200).json(quote);
     } catch (error) {
         res.status(500).json({ message: error.message });
